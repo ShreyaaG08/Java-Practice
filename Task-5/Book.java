@@ -20,6 +20,10 @@ public class Book {
 		setPrice(price);
 		displayBookData();
 	}
+	public Book() {
+		acceptBookData();
+		displayBookData();
+	}
 
 	public void setTitle(String t) {
 		title = t;
@@ -48,7 +52,7 @@ public class Book {
 	public void acceptBookData() {
 		System.out.println("Enter Book Title- ");
 		setTitle(sc.next());
-		System.out.println("Enter Authoet Name- ");
+		System.out.println("Enter Author Name- ");
 		setAuthor(sc.next());
 		System.out.println("Enter Book Price- ");
 		setPrice(sc.nextDouble());
