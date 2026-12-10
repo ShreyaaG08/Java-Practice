@@ -38,9 +38,8 @@ public class Account {
 	}
 
 	public void acceptData() {
-		Scanner sc = new Scanner(System.in);
-		System.out.println("Enter accout number- ");
-		setNumber(sc.nextInt());
+		System.out.println("Enter account number- ");
+		setNumber(sc.nextLong());
 		System.out.println("Enter balance- ");
 		setBalance(sc.nextDouble());
 	}
