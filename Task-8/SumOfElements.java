@@ -13,12 +13,12 @@ public class SumOfElements {
 		}
 	}
 
-	public void sumOfElements(int[] b) {
+	public int sumOfElements(int[] b) {
 		int sum = 0;
 		for (int k = 0; k < b.length; k++) {
 			sum = sum + b[k];
 		}
-		System.out.println("Sum of array elements is " + sum);
+		return sum;
 	}
 
 }

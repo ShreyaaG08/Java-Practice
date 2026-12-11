@@ -13,7 +13,8 @@ public class SumOfElementsMain {
 		n = sc.nextInt();
 		int arr[] = new int[n];
 		e.acceptElement(arr);
-		e.sumOfElements(arr);
+		int sum=e.sumOfElements(arr);
+		System.out.println("Sum of array elements- "+sum);
 	}
 
 }
